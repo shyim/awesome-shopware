@@ -155,6 +155,7 @@ Inspired by [ziadoz/awesome-php](https://github.com/ziadoz/awesome-php)
 - [iPayment](https://github.com/shopwareLabs/SwagPaymentIpayment) - IPayment integration.
 - [https://github.com/steampixel/SteamPixelSepa] - Show SEPA payment fields on checkout page
 - [https://nowpayments.io/payment-integration/shopware-plugin] - crypto payment for shopware 6
+- [OxPay Crypto Payment Gateway](https://github.com/Oxchanger/oxpay-shopware6) - Open-source MIT crypto payment gateway (USDT, USDC, TON, SOL, BTC) with Non-Custodial & Custodial modes and HMAC-SHA256 webhooks.
 
 ## Themes
 
