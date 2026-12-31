@@ -62,6 +62,8 @@ Inspired by [ziadoz/awesome-php](https://github.com/ziadoz/awesome-php)
 - [Shopware 5 API SDK C#](https://github.com/shopdoktor/shopware-csharp-api-connector) - Shopware 5 API SDK written in C#.
 - [Shopware 5 API SDK PHP](https://github.com/neta-io/shopware-sdk) - Shopware 5 API SDK written in PHP.
 
+- [WareRushAI](https://warerushai.com) - Bi-directional European e-commerce ERP & WMS connector for Shopware with POS, 3PL fulfillment, 60+ EU couriers, and BaseLinker/Stocky migration.
+
 ## Development Plugins
 
 - [Adminer for Shopware](https://github.com/FriendsOfShopware/FroshAdminer) - A web database client integration.
